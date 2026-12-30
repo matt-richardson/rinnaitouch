@@ -1,4 +1,12 @@
-﻿# Rinnai/Brivis Touch Wifi HASS integration
+﻿> **This is a patched copy of [funtastix/rinnaitouch](https://github.com/funtastix/rinnaitouch) 0.13.1**, kept on the `patched` branch until these are merged upstream:
+>
+> - [#112](https://github.com/funtastix/rinnaitouch/pull/112): wait for the controller to change mode before turning the unit on
+> - [#114](https://github.com/funtastix/rinnaitouch/pull/114): fix the TypeError when Home Assistant stops
+> - [#115](https://github.com/funtastix/rinnaitouch/pull/115): don't remove entities before the unit's capabilities are known
+>
+> It stays on the stable pyrinnaitouch 0.13.x. Upstream's `master` uses a beta. For anything else, use the original.
+
+# Rinnai/Brivis Touch Wifi HASS integration
 
 ![Pylint](https://github.com/funtastix/rinnaitouch/workflows/Pylint/badge.svg)
 
